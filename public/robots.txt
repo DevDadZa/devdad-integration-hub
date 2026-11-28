@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# // Colossians 3:23 - Whatever you do, work at it with all your heart.

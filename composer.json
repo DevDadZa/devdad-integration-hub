@@ -1,0 +1,73 @@
+{
+  "name": "devdadza/integration-hub",
+  "description": "Shield-protected CI4 dashboard for DevDad OpenAI, WATI, Telegram and QR-linked WhatsApp integrations.",
+  "license": "proprietary",
+  "type": "project",
+  "homepage": "https://devdad.co.za",
+  "support": {
+    "source": "https://github.com/DevDadZa"
+  },
+  "require": {
+    "php": "^8.2",
+    "codeigniter4/framework": "^4.7.4",
+    "codeigniter4/shield": "^1.5",
+    "devdadza/ci4-openai": "dev-main",
+    "devdadza/ci4-wati": "dev-main",
+    "devdadza/ci4-telegram": "dev-main",
+    "devdadza/ci4-whatsapp": "dev-main",
+    "ext-openssl": "*"
+  },
+  "require-dev": {
+    "fakerphp/faker": "^1.9",
+    "mikey179/vfsstream": "^1.6",
+    "phpunit/phpunit": "^10.5.16"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/",
+      "Config\\": "app/Config/"
+    },
+    "exclude-from-classmap": [
+      "**/Database/Migrations/**"
+    ]
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\Support\\": "tests/_support"
+    }
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "preferred-install": "dist",
+    "sort-packages": true,
+    "github-protocols": [
+      "https"
+    ]
+  },
+  "scripts": {
+    "test": "phpunit --no-coverage"
+  },
+  "repositories": {
+    "openai": {
+      "type": "vcs",
+      "url": "https://github.com/DevDadZa/ci4-openai.git"
+    },
+    "wati": {
+      "type": "vcs",
+      "url": "https://github.com/DevDadZa/ci4-wati.git"
+    },
+    "telegram": {
+      "type": "vcs",
+      "url": "https://github.com/DevDadZa/ci4-telegram.git"
+    },
+    "whatsapp": {
+      "type": "vcs",
+      "url": "https://github.com/DevDadZa/ci4-whatsapp.git"
+    }
+  },
+  "authors": [
+    {
+      "name": "Alwyn C. Joubert (DevDad)"
+    }
+  ]
+}
