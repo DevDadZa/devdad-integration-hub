@@ -6,6 +6,8 @@
 
 By [Alwyn C. Joubert · DevDad](https://devdad.co.za) · [LinkedIn](https://www.linkedin.com/in/acjoubert/)
 
+[Project overview on DevDadZA](https://devdad.co.za/projects/devdad-integration-hub/)
+
 All integrations start **disabled**. Administrators enter credentials, approve recipients and choose
 when to run a test. Saving settings does not contact a provider. This is a single-organization
 administration starter, not a multi-tenant SaaS product.
